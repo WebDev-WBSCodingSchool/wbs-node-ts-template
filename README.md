@@ -44,9 +44,8 @@ The `dist/` directory is created when you run `npm run build`.
 | ------------------ | ------------------------------------------------------- |
 | `npm run dev`      | Run `src/app.ts` directly with Node and restart on save |
 | `npm run build`    | Compile TypeScript from `src/` to JavaScript in `dist/` |
-| `npm run start`    | Build first, then run `dist/app.js`                     |
+| `npm run start`    | Run `dist/app.js` after `npm run build`                 |
 | `npm run prebuild` | Remove the old `dist/` directory before building        |
-| `npm run prestart` | Build automatically before `npm run start`              |
 
 ## 🔧 Features
 
